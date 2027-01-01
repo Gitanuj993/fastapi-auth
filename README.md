@@ -48,6 +48,26 @@ M7	Security vulnerabilities
 M8	Testing and production readiness
 ```
 
+## File Structure
+
+Version 1
+```txt
+fastapi-us.../
+├── app/
+│   ├── __init__.py
+│   ├── config.py
+│   ├── database.py
+│   ├── main.py
+│   ├── schemas.py
+│   └── security.py
+├── .env
+├── .env.example
+├── .gitignore
+├── database_queries.sql
+├── README.md
+└── requirements.txt
+```
+
 
 ### M1 : User model and registration 
 *First Guess it by yourself then compare
