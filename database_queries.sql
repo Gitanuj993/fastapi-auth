@@ -8,8 +8,10 @@ CREATE TABLE users(
 	role VARCHAR(20) NOT NULL DEFAULT 'user',
 	created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
 
-	CONSTRAINT valid_user_role(
-				CHECK ( role IN ('user','admin')
-				)
-	)
-);
+	CONSTRAINT valid_user_role CHECK ( role IN ('user','admin')) 
+
+	);
+
+
+-- 
+select * from users ;
