@@ -68,6 +68,28 @@ fastapi-us.../
 └── requirements.txt
 ```
 
+Version 2 :
+```txt
+project/
+│
+├── app/
+│   ├── __init__.py
+│   ├── main.py
+│   ├── database.py
+│   ├── models.py
+│   ├── schemas.py
+│   ├── auth.py
+│   ├── dependencies.py
+│   └── routers.py
+│
+├── alembic/
+├── .env
+├── .env.example
+├── .gitignore
+├── alembic.ini
+└── requirements.txt
+```
+
 
 ### M1 : User model and registration 
 *First Guess it by yourself then compare
