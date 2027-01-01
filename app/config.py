@@ -1,18 +1,15 @@
-from pydantic_settings import BaseSettings, SettingConfigDict
+from pydantic_settings import BaseSettings, SettingsConfigDict
 
 class Settings(BaseSettings) :
 
-    model_config = SettingConfigDict(
+    model_config = SettingsConfigDict(
         env_file=".env",
         extra="ignore",
         case_sensitive=False,
     )
 
-    database_url : str = None
-    jwt_secret_key : str = None
-    jwt_algorithm : str = "HS256"
+    database_url : str = "postgresql+psycopg://postgres:root@localhost:5432/auth_users"
 
-    access_token_expire_minutes : int = 60
 
-def get_settings() -> Settings :
-    return Settings
+def get_settings():
+    return Settings()
