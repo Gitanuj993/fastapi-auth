@@ -1,9 +1,18 @@
 from pydantic_settings import BaseSettings, SettingConfigDict
 
 class Settings(BaseSettings) :
-    database_url : str
-    jwt_secret_key : str
+
+    model_config = SettingConfigDict(
+        env_file=".env",
+        extra="ignore",
+        case_sensitive=False,
+    )
+
+    database_url : str = None
+    jwt_secret_key : str = None
     jwt_algorithm : str = "HS256"
 
     access_token_expire_minutes : int = 60
-    model_config = SettingConfigDict(env_file=".env",extra="ignore")
+
+def get_settings() -> Settings :
+    return Settings
